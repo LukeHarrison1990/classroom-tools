@@ -4,7 +4,7 @@ All notable changes to Classroom Toolkit. Versions follow
 [Semantic Versioning](https://semver.org/). Your settings and lists always
 carry over from one version to the next.
 
-## Unreleased
+## 1.1.6 (2026-12-16)
 
 ### Changed
 - Sharper icon at small sizes: the notification-area and taskbar icons use a

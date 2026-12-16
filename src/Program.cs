@@ -15,9 +15,9 @@ using System.Windows.Forms;
 [assembly: AssemblyDescription("Timers, pickers, quiz games and other classroom tools")]
 [assembly: AssemblyCopyright("Copyright (c) 2026 Luke Harrison. MIT licence.")]
 [assembly: AssemblyCompany("Luke Harrison")]
-[assembly: AssemblyVersion("1.1.5.0")]
-[assembly: AssemblyFileVersion("1.1.5.0")]
-[assembly: AssemblyInformationalVersion("1.1.5")]
+[assembly: AssemblyVersion("1.1.6.0")]
+[assembly: AssemblyFileVersion("1.1.6.0")]
+[assembly: AssemblyInformationalVersion("1.1.6")]
 
 namespace ClassroomToolkit
 {
