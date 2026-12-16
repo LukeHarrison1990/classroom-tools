@@ -121,7 +121,7 @@ All four use your own question sets, so one set of questions works in every game
 | **Learn Student Names** | Practise new names from a folder of photos. |
 | **Report Statement Builder** | Builds report comments from a bank of statements, with the right name and pronouns. |
 | **Special Characters** | Maths symbols, Greek letters, accents and more, to copy and paste. |
-| **Text Tidy** | Change case, sort, remove duplicates, swap "Surname, First" and count. |
+| **Text Tidy** | Change case, sort, remove duplicates, reverse name order and count. |
 
 ### Learner
 
@@ -173,7 +173,7 @@ files in `Documents\Classroom Toolkit`, one item per line:
 | `Statements` | `#` starts a section. Placeholders: `{name}`, `{subject}`, `{he}`, `{him}`, `{his}`, `{himself}` (capitalise to start a sentence), and `{is\|are}`-style verb choices. |
 | `Quotes` | One per line, optionally followed by `\| Author`. |
 
-**Portable mode:** create an empty folder called `Data` beside
+**Portable mode:** put a new, empty `Data` folder next to
 `ClassroomToolkit.exe`. If it exists and can be written to, everything is kept
 there instead, which is handy on a USB stick.
 

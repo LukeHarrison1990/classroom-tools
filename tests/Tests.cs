@@ -19,14 +19,14 @@ static class Tests {
     Theme.Init(); Store.Init(); Tools.Register();
     string tmp = Path.Combine(Path.GetTempPath(), "ct-tests"); Directory.CreateDirectory(tmp);
     // class lists
-    string cp = Path.Combine(tmp, "c.txt"); File.WriteAllText(cp, "Bob Apple\r\nTim Burr=3\r\n\r\n# note\r\nSkip Me=0\r\n");
+    string cp = Path.Combine(tmp, "c.txt"); File.WriteAllText(cp, "Ava Lin\r\nNoah Reed=3\r\n\r\n# note\r\nSkip Me=0\r\n");
     var cl = Store.LoadClass(cp);
-    Check(cl.Count == 3 && cl[1].Name == "Tim Burr" && cl[1].Weight == 3 && cl[2].Weight == 0, "class list with weights");
+    Check(cl.Count == 3 && cl[1].Name == "Noah Reed" && cl[1].Weight == 3 && cl[2].Weight == 0, "class list with weights");
     // questions: both formats, ANSI encoded
     string qp = Path.Combine(tmp, "q.txt");
-    File.WriteAllBytes(qp, System.Text.Encoding.GetEncoding(1252).GetBytes("[QuestionAndAnswer]\r\nQ=What is the unit of energy?\r\nA=Joule_#_(J)\r\nQ=Temp unit?\r\nA=°C\r\n[Maths]\r\n2+2 | 4\r\nNo answer line\r\n"));
+    File.WriteAllBytes(qp, System.Text.Encoding.GetEncoding(1252).GetBytes("[QuestionAndAnswer]\r\nQ=How many sides does a hexagon have?\r\nA=Six_#_(6)\r\nQ=Temp unit?\r\nA=°C\r\n[Maths]\r\n2+2 | 4\r\nNo answer line\r\n"));
     var qs = Store.LoadQuestions(qp);
-    Check(qs.Count == 4 && qs[0].A == "Joule (J)" && qs[0].Category == "" && qs[1].A == "°C" && qs[2].Category == "Maths" && qs[2].A == "4" && qs[3].A == "", "question formats and ANSI text");
+    Check(qs.Count == 4 && qs[0].A == "Six (6)" && qs[0].Category == "" && qs[1].A == "°C" && qs[2].Category == "Maths" && qs[2].A == "4" && qs[3].A == "", "question formats and ANSI text");
     // settings round trip
     Store.Set("t.multi", "a\r\nb=c\\d"); 
     typeof(Store).GetMethod("LoadSettings", BindingFlags.NonPublic|BindingFlags.Static).Invoke(null, null);

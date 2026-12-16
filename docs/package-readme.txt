@@ -102,8 +102,8 @@ They are kept in  Documents\Classroom Toolkit  in these folders:
                sentence, and {is|are} style verb choices.
   Quotes       one per line, optionally followed by  | Author
 
-Portable use (USB stick or shared drive): create an empty folder called
-Data beside ClassroomToolkit.exe. If that folder exists and can be
+Portable use (USB stick or shared drive): put a new, empty Data folder
+next to ClassroomToolkit.exe. If that folder exists and can be
 written to, everything is kept there instead of in Documents.
 
 

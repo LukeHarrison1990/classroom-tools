@@ -965,7 +965,7 @@ namespace ClassroomToolkit
             add("Remove blank lines", t => Each(t, l => l.Where(x => x.Trim().Length > 0)));
             add("Trim extra spaces", t => Each(t, l => l.Select(x => string.Join(" ", x.Split(new[] { ' ', '\t' }, StringSplitOptions.RemoveEmptyEntries)))));
             heading("Names and numbers");
-            add("Swap first and last name", t => Each(t, l => l.Select(Swap)));
+            add("Reverse name order", t => Each(t, l => l.Select(Swap)));
             add("Number the lines", t => { int n = 0; return Each(t, l => l.Select(x => (++n) + ". " + x)); });
             add("Sum and average", t => { Stats(t); return t; });
 

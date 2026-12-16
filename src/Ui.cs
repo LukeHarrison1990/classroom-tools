@@ -411,7 +411,7 @@ namespace ClassroomToolkit
             return t.Box;
         }
 
-        // Keep-on-top and full-screen buttons, at the right-hand end of the toolbar.
+        // Keep-on-top and full-screen buttons sit at the far end of the toolbar.
         protected void AddWindowButtons(bool startOnTop)
         {
             pinButton = new FlatButton("", Glyph.Pin, false);

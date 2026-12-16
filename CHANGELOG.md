@@ -9,11 +9,16 @@ carry over from one version to the next.
 ### Changed
 - Sharper icon at small sizes: the notification-area and taskbar icons use a
   simplified drawing with bigger lights at 16 to 32 pixels.
+- Text Tidy: the button that turns "Sam Jones" into "Jones, Sam" (and back)
+  is now called **Reverse name order**.
+- Clearer wording for setting up portable mode in the README, the readme in
+  the zip and the website.
 
 ### Project
 - A website, published to GitHub Pages from `site/`.
 - New README, contributing guide, code of conduct, issue and pull request
   templates, branding (logo, icon sources) and screenshots.
+- New sample names and questions in the tests.
 - `build.bat test` builds and runs the tests; they now run in portable mode,
   so they never touch your own settings or lists.
 - GitHub Actions runs the tests on every push, and release notes come from
