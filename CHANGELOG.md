@@ -4,6 +4,12 @@ All notable changes to Classroom Toolkit. Versions follow
 [Semantic Versioning](https://semver.org/). Your settings and lists always
 carry over from one version to the next.
 
+## Unreleased
+
+### Project
+- Deployment guide: unblock the downloaded zip before extracting it, so
+  copies on a share or on each PC don't show a security warning at sign-in.
+
 ## 1.1.6 (2026-12-16)
 
 ### Changed
